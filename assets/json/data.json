@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Apartment",
+    "city": "Miami",
+    "price": 1200,
+    "image": "https://picsum.photos/id/1/200/300",
+    "description": "Spacious 2-bedroom apartment with ocean view."
+  },
+  {
+    "id": 2,
+    "title": "Luxury Condo",
+    "city": "New York",
+    "price": 2500,
+    "image": "https://picsum.photos/id/2/200/300",
+    "description": "Elegant 3-bedroom condo in the heart of Manhattan."
+  },
+  {
+    "id": 3,
+    "title": "Cozy Studio",
+    "city": "San Francisco",
+    "price": 950,
+    "image": "https://picsum.photos/id/3/200/300",
+    "description": "Charming studio apartment with city views."
+  },
+  {
+    "id": 4,
+    "title": "Penthouse Suite",
+    "city": "Los Angeles",
+    "price": 5000,
+    "image": "https://picsum.photos/id/4/200/300",
+    "description": "Exclusive penthouse with breathtaking views of the skyline."
+  },
+  {
+    "id": 5,
+    "title": "Beachfront House",
+    "city": "Miami",
+    "price": 4000,
+    "image": "https://picsum.photos/id/5/200/300",
+    "description": "Gorgeous 4-bedroom home with direct beach access."
+  },
+  {
+    "id": 6,
+    "title": "Rustic Cabin",
+    "city": "Aspen",
+    "price": 1800,
+    "image": "https://picsum.photos/id/6/200/300",
+    "description": "Charming cabin surrounded by mountain views."
+  },
+  {
+    "id": 7,
+    "title": "Urban Loft",
+    "city": "Chicago",
+    "price": 2200,
+    "image": "https://picsum.photos/id/7/200/300",
+    "description": "Stylish loft with industrial finishes in downtown Chicago."
+  },
+  {
+    "id": 8,
+    "title": "Country Villa",
+    "city": "Austin",
+    "price": 3000,
+    "image": "https://picsum.photos/id/8/200/300",
+    "description": "Spacious villa with large garden and private pool."
+  },
+  {
+    "id": 9,
+    "title": "Suburban Home",
+    "city": "Dallas",
+    "price": 2300,
+    "image": "https://picsum.photos/id/9/200/300",
+    "description": "4-bedroom home in a quiet suburban neighborhood."
+  },
+  {
+    "id": 10,
+    "title": "City Apartment",
+    "city": "Los Angeles",
+    "price": 1600,
+    "image": "https://picsum.photos/id/10/200/300",
+    "description": "Modern apartment with easy access to downtown LA."
+  },
+  {
+    "id": 11,
+    "title": "Minimalist Loft",
+    "city": "Seattle",
+    "price": 1700,
+    "image": "https://picsum.photos/id/11/200/300",
+    "description": "Sleek, minimalist loft with plenty of natural light."
+  },
+  {
+    "id": 12,
+    "title": "Downtown Studio",
+    "city": "New York",
+    "price": 1800,
+    "image": "https://picsum.photos/id/12/200/300",
+    "description": "Compact studio in the center of NYC."
+  },
+  {
+    "id": 13,
+    "title": "Countryside Cottage",
+    "city": "Portland",
+    "price": 1100,
+    "image": "https://picsum.photos/id/13/200/300",
+    "description": "Cozy cottage in a peaceful countryside setting."
+  },
+  {
+    "id": 14,
+    "title": "Luxury Estate",
+    "city": "Beverly Hills",
+    "price": 8000,
+    "image": "https://picsum.photos/id/14/200/300",
+    "description": "Stunning estate with a large pool and tennis courts."
+  },
+  {
+    "id": 15,
+    "title": "Modern Loft",
+    "city": "San Francisco",
+    "price": 2500,
+    "image": "https://picsum.photos/id/15/200/300",
+    "description": "Trendy loft in the heart of San Francisco."
+  },
+  {
+    "id": 16,
+    "title": "Charming Bungalow",
+    "city": "Miami",
+    "price": 1500,
+    "image": "https://picsum.photos/id/16/200/300",
+    "description": "Cozy bungalow with a private garden."
+  },
+  {
+    "id": 17,
+    "title": "Eco-Friendly House",
+    "city": "Denver",
+    "price": 2500,
+    "image": "https://picsum.photos/id/17/200/300",
+    "description": "Sustainable home with solar panels and energy-efficient systems."
+  },
+  {
+    "id": 18,
+    "title": "Historical Mansion",
+    "city": "Boston",
+    "price": 6000,
+    "image": "https://picsum.photos/id/18/200/300",
+    "description": "Elegant mansion with a rich history and classic architecture."
+  },
+  {
+    "id": 19,
+    "title": "Luxury Penthouse",
+    "city": "Chicago",
+    "price": 7000,
+    "image": "https://picsum.photos/id/19/200/300",
+    "description": "Top-floor penthouse with panoramic city views."
+  },
+  {
+    "id": 20,
+    "title": "Renovated Condo",
+    "city": "Seattle",
+    "price": 2200,
+    "image": "https://picsum.photos/id/20/200/300",
+    "description": "Fully renovated condo with modern amenities."
+  },
+  {
+    "id": 21,
+    "title": "Beach House",
+    "city": "San Diego",
+    "price": 3500,
+    "image": "https://picsum.photos/id/21/200/300",
+    "description": "Beachfront house with stunning ocean views."
+  },
+  {
+    "id": 22,
+    "title": "Luxury Townhouse",
+    "city": "Washington D.C.",
+    "price": 4500,
+    "image": "https://picsum.photos/id/22/200/300",
+    "description": "Spacious townhouse with 3 bedrooms and a rooftop terrace."
+  },
+  {
+    "id": 23,
+    "title": "Coastal Villa",
+    "city": "Hawaii",
+    "price": 6000,
+    "image": "https://picsum.photos/id/23/200/300",
+    "description": "Exclusive coastal villa with a private beach."
+  },
+  {
+    "id": 24,
+    "title": "Luxury Loft",
+    "city": "Boston",
+    "price": 3000,
+    "image": "https://picsum.photos/id/24/200/300",
+    "description": "Sophisticated loft with high ceilings and exposed brick."
+  },
+  {
+    "id": 25,
+    "title": "City View Apartment",
+    "city": "Austin",
+    "price": 1800,
+    "image": "https://picsum.photos/id/25/200/300",
+    "description": "Modern apartment with incredible city views."
+  },
+  {
+    "id": 26,
+    "title": "Mountain Lodge",
+    "city": "Colorado Springs",
+    "price": 3500,
+    "image": "https://picsum.photos/id/26/200/300",
+    "description": "Luxury lodge surrounded by picturesque mountain scenery."
+  },
+  {
+    "id": 27,
+    "title": "Urban Loft",
+    "city": "Los Angeles",
+    "price": 2600,
+    "image": "https://picsum.photos/id/27/200/300",
+    "description": "Chic urban loft with modern finishes."
+  },
+  {
+    "id": 28,
+    "title": "Suburban Estate",
+    "city": "Dallas",
+    "price": 5000,
+    "image": "https://picsum.photos/id/28/200/300",
+    "description": "Expansive estate with a large yard and private pool."
+  },
+  {
+    "id": 29,
+    "title": "Riverside Condo",
+    "city": "Portland",
+    "price": 2100,
+    "image": "https://picsum.photos/id/29/200/300",
+    "description": "Stylish condo with river views and easy city access."
+  },
+  {
+    "id": 30,
+    "title": "Countryside Manor",
+    "city": "Charlotte",
+    "price": 5000,
+    "image": "https://picsum.photos/id/30/200/300",
+    "description": "Spacious manor with a private estate and horse stables."
+  },
+  {
+    "id": 31,
+    "title": "High-Rise Apartment",
+    "city": "Miami",
+    "price": 3200,
+    "image": "https://picsum.photos/id/31/200/300",
+    "description": "Luxury high-rise apartment with ocean and city views."
+  },
+  {
+    "id": 32,
+    "title": "Ranch Style Home",
+    "city": "Dallas",
+    "price": 2800,
+    "image": "https://picsum.photos/id/32/200/300",
+    "description": "Spacious ranch-style home with a large garden and pool."
+  },
+  {
+    "id": 33,
+    "title": "Modern Villa",
+    "city": "Los Angeles",
+    "price": 4000,
+    "image": "https://picsum.photos/id/33/200/300",
+    "description": "Contemporary villa with expansive views and a private pool."
+  },
+  {
+    "id": 34,
+    "title": "Traditional Cottage",
+    "city": "Lake Tahoe",
+    "price": 1500,
+    "image": "https://picsum.photos/id/34/200/300",
+    "description": "Cozy cottage nestled in the woods by Lake Tahoe."
+  },
+  {
+    "id": 35,
+    "title": "Luxury Ranch",
+    "city": "Austin",
+    "price": 6000,
+    "image": "https://picsum.photos/id/35/200/300",
+    "description": "Exclusive ranch property with expansive land and stables."
+  },
+  {
+    "id": 36,
+    "title": "Industrial Loft",
+    "city": "Chicago",
+    "price": 2000,
+    "image": "https://picsum.photos/id/36/200/300",
+    "description": "Loft with exposed pipes and concrete floors."
+  },
+  {
+    "id": 37,
+    "title": "Mediterranean Villa",
+    "city": "San Diego",
+    "price": 5500,
+    "image": "https://picsum.photos/id/37/200/300",
+    "description": "Luxury Mediterranean villa with oceanfront views."
+  },
+  {
+    "id": 38,
+    "title": "Smart Home",
+    "city": "San Francisco",
+    "price": 3500,
+    "image": "https://picsum.photos/id/38/200/300",
+    "description": "State-of-the-art smart home with integrated technology."
+  },
+  {
+    "id": 39,
+    "title": "Loft Apartment",
+    "city": "Boston",
+    "price": 2200,
+    "image": "https://picsum.photos/id/39/200/300",
+    "description": "Trendy loft apartment with open floor plan and high ceilings."
+  },
+  {
+    "id": 40,
+    "title": "Oceanfront Property",
+    "city": "Hawaii",
+    "price": 6500,
+    "image": "https://picsum.photos/id/40/200/300",
+    "description": "Breathtaking oceanfront home with private beach access."
+  },
+  {
+    "id": 41,
+    "title": "Coastal Cottage",
+    "city": "Maine",
+    "price": 2000,
+    "image": "https://picsum.photos/id/41/200/300",
+    "description": "Charming cottage with stunning coastal views."
+  },
+  {
+    "id": 42,
+    "title": "Luxury Apartment",
+    "city": "Washington D.C.",
+    "price": 3800,
+    "image": "https://picsum.photos/id/42/200/300",
+    "description": "Modern apartment with top-tier amenities and location."
+  },
+  {
+    "id": 43,
+    "title": "Art Deco Apartment",
+    "city": "Miami",
+    "price": 2800,
+    "image": "https://picsum.photos/id/43/200/300",
+    "description": "Art Deco-style apartment with an elegant design."
+  },
+  {
+    "id": 44,
+    "title": "Country House",
+    "city": "Tennessee",
+    "price": 2200,
+    "image": "https://picsum.photos/id/44/200/300",
+    "description": "Charming country house with a large yard and garden."
+  },
+  {
+    "id": 45,
+    "title": "Grand Estate",
+    "city": "Los Angeles",
+    "price": 10000,
+    "image": "https://picsum.photos/id/45/200/300",
+    "description": "Opulent estate with multiple guest houses and a large pool."
+  },
+  {
+    "id": 46,
+    "title": "Suburban Bungalow",
+    "city": "Phoenix",
+    "price": 1300,
+    "image": "https://picsum.photos/id/46/200/300",
+    "description": "Quaint bungalow in a peaceful suburban neighborhood."
+  },
+  {
+    "id": 47,
+    "title": "Mountain Retreat",
+    "city": "Aspen",
+    "price": 5000,
+    "image": "https://picsum.photos/id/47/200/300",
+    "description": "Exclusive mountain retreat with ski-in, ski-out access."
+  },
+  {
+    "id": 48,
+    "title": "Lakefront Cabin",
+    "city": "Upstate New York",
+    "price": 2200,
+    "image": "https://picsum.photos/id/48/200/300",
+    "description": "Cozy cabin on the lake with beautiful views."
+  },
+  {
+    "id": 49,
+    "title": "Contemporary Mansion",
+    "city": "Beverly Hills",
+    "price": 12000,
+    "image": "https://picsum.photos/id/49/200/300",
+    "description": "Modern mansion with lavish finishes and sweeping views."
+  },
+  {
+    "id": 50,
+    "title": "Cozy Apartment",
+    "city": "Seattle",
+    "price": 1300,
+    "image": "https://picsum.photos/id/50/200/300",
+    "description": "Compact and cozy apartment with a central location."
+  }
+]
